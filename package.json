@@ -1,0 +1,8 @@
+{
+  "name": "dsh-boot-restore",
+  "version": "0.6.0",
+  "description": "DSH plugin: auto-resume the last active (duty) session after service restart, so scheduled tasks run unattended",
+  "main": "index.cjs",
+  "license": "MIT",
+  "keywords": ["dsh", "deepseek-harness", "plugin", "scheduler", "unattended", "boot", "resume"]
+}
